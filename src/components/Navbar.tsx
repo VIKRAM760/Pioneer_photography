@@ -127,7 +127,7 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       <div
-        className={`fixed inset-0 top-20 z-40 flex flex-col justify-between bg-obsidian/98 px-6 py-10 backdrop-blur-xl transition-all duration-300 lg:hidden ${
+        className={`fixed inset-0 top-20 z-40 flex flex-col justify-between bg-black px-6 py-10 backdrop-blur-xl transition-all duration-300 lg:hidden ${
           menuOpen ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0"
         }`}
         aria-hidden={!menuOpen}
