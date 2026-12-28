@@ -13,6 +13,20 @@ import {
 import { business, faqs, services } from "../data";
 import SectionHeading from "../components/SectionHeading";
 import Reveal from "../components/Reveal";
+import Seo from "../components/Seo";
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: faq.answer,
+    },
+  })),
+};
 
 const whatsappBase = `https://wa.me/${business.intlPhone}`;
 
@@ -63,11 +77,18 @@ export default function ContactPage() {
 
   return (
     <>
+      <Seo
+        title="Contact & Book a Shoot — Pune, Mumbai, Nashik & Maharashtra"
+        description="Reserve your wedding, pre-wedding, maternity, baby shoot, or videography date with Pixel Pioneer Photography. Call, WhatsApp, or email for a custom quote across Maharashtra."
+        keywords="book photographer Maharashtra, contact Pixel Pioneer Photography, wedding photography booking Pune Mumbai, WhatsApp photographer booking"
+        structuredData={faqJsonLd}
+      />
       {/* Header */}
       <section className="bg-obsidian px-5 pb-16 pt-32 text-white sm:px-8 md:pt-40 lg:px-10">
         <div className="mx-auto max-w-7xl">
-            <SectionHeading
-              theme="dark"
+          <SectionHeading
+            as="h1"
+            theme="dark"
               eyebrow="Contact &amp; Booking · Maharashtra"
               title="Let’s reserve your date"
               description="Available across Pune, Mumbai, Nashik, Kolhapur, Mahabaleshwar & beyond. Enquiries open directly in WhatsApp for the fastest response."

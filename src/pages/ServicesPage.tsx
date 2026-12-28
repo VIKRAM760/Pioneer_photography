@@ -3,14 +3,21 @@ import { ArrowRight, Check, Sparkles } from "lucide-react";
 import { collections, services } from "../data";
 import SectionHeading from "../components/SectionHeading";
 import Reveal from "../components/Reveal";
+import Seo from "../components/Seo";
 
 export default function ServicesPage() {
   return (
     <>
+      <Seo
+        title="Services — Wedding, Pre-wedding, Maternity, Baby & 4K Video"
+        description="Discover photography and 4K videography services by Pixel Pioneer Photography: Maharashtrian weddings, pre-wedding shoots, maternity, newborn Barse shoots, indoor studio & outdoor sessions."
+        keywords="wedding photography packages Maharashtra, pre-wedding shoot services Pune Mumbai, maternity photography Nashik, newborn baby shoot, cinematic wedding videography"
+      />
       {/* Header */}
       <section className="bg-obsidian px-5 pb-16 pt-32 text-white sm:px-8 md:pt-40 lg:px-10">
         <div className="mx-auto max-w-7xl">
           <SectionHeading
+            as="h1"
             theme="dark"
             eyebrow="Our Services"
             title="Photography &amp; cinema tailored to you"

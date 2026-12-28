@@ -5,6 +5,7 @@ import { galleryCategories, galleryItems, type GalleryCategory } from "../data";
 import SectionHeading from "../components/SectionHeading";
 import Lightbox from "../components/Lightbox";
 import Reveal from "../components/Reveal";
+import Seo from "../components/Seo";
 
 export default function PortfolioPage() {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -31,10 +32,20 @@ export default function PortfolioPage() {
 
   return (
     <>
+      <Seo
+        title={
+          activeCategory === "All"
+            ? "Portfolio — Maharashtra Weddings, Portraits & Films"
+            : `${activeCategory} Portfolio — Maharashtra Photography`
+        }
+        description="Explore Pixel Pioneer Photography's gallery across Maharashtrian weddings, pre-wedding shoots, Sahyadri hills, Mumbai twilight, maternity glow, newborn sessions, and portraits."
+        keywords="photography portfolio Maharashtra, Marathi bride photos, Sahyadri pre-wedding photos, Marine Drive portraits, wedding gallery Pune Mumbai"
+      />
       {/* Header Banner */}
       <section className="bg-obsidian px-5 pb-16 pt-32 text-white sm:px-8 md:pt-40 lg:px-10">
         <div className="mx-auto max-w-7xl">
           <SectionHeading
+            as="h1"
             theme="dark"
             eyebrow="Portfolio"
             title="A gallery of honest emotion &amp; craft"

@@ -1,0 +1,5 @@
+# Pixel Pioneer Photography — robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://pioneerphotographer.vercel.app/sitemap.xml

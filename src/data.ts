@@ -580,4 +580,6 @@ export const serviceCities = [
   "Satara",
   "Konkan",
   "Chhatrapati Sambhajinagar",
+  "solapur",
+  "sangli",
 ];

@@ -12,8 +12,8 @@
   --color-stone: #6c6860;
   --color-ink: #1a1918;
 
-  --font-display: "Cormorant Garamond", Georgia, serif;
-  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Poppins", sans-serif;
+  --font-body: "Poppins", sans-serif;
 }
 
 :root {

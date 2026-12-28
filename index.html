@@ -1,23 +1,116 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Pixel Pioneer Photography in Maharashtra, India — Maharashtrian wedding, pre-wedding, maternity, baby shoots, portraits, and cinematic 4K videography across Pune, Mumbai, Nashik & Kolhapur."
-    />
-    <meta name="theme-color" content="#0b0b0e" />
-    <title>Pixel Pioneer Photography — Maharashtra, India</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<html lang="en-IN">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/favicon.svg" />
+
+  <!-- Primary SEO Meta Tags -->
+  <title>Pixel Pioneer Photography — Wedding &amp; Portrait Studio</title>
+  <meta name="description"
+    content="Pixel Pioneer Photography in Maharashtra, India — Maharashtrian wedding, pre-wedding, maternity, baby shoots, portraits, and cinematic 4K videography across Pune, Mumbai, Nashik, Kolhapur &amp; beyond." />
+  <meta name="keywords"
+    content="Pixel Pioneer Photography, wedding photographer Maharashtra, Marathi wedding photography, pre-wedding shoot Mahabaleshwar, photographer in Pune, photographer in Mumbai, Nashik wedding photography, Kolhapur wedding photographer, maternity shoot Maharashtra, newborn baby shoot Barse, 4K wedding videography" />
+  <meta name="author" content="Pixel Pioneer Photography" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#0b0b0e" />
+  <link rel="canonical" href="https://pioneerphotographer.vercel.app/" />
+
+  <!-- Regional Geo Signals -->
+  <meta name="geo.region" content="IN-MH" />
+  <meta name="geo.placename" content="Maharashtra, India" />
+
+  <!-- Open Graph / WhatsApp / Facebook Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Pixel Pioneer Photography" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:title" content="Pixel Pioneer Photography — Wedding &amp; Portrait Studio" />
+  <meta property="og:description"
+    content="Editorial wedding, pre-wedding, maternity, baby shoots, portraits, and 4K cinema across Pune, Mumbai, Nashik, Kolhapur &amp; Maharashtra." />
+  <meta property="og:url" content="https://pioneerphotographer.vercel.app/" />
+  <meta property="og:image" content="https://pioneerphotographer.vercel.app/og-image.jpg" />
+  <meta property="og:image:alt"
+    content="Pixel Pioneer Photography — Heritage twilight wedding portrait in Maharashtra" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pixel Pioneer Photography — Wedding &amp; Portrait Studio" />
+  <meta name="twitter:description"
+    content="Editorial wedding, pre-wedding, maternity, baby shoots, portraits, and 4K cinema across Maharashtra, India." />
+  <meta name="twitter:image" content="https://pioneerphotographer.vercel.app/og-image.jpg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+    rel="stylesheet" />
+
+  <!-- Structured Data (JSON-LD) for Google Search -->
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "@id": "https://pioneerphotographer.vercel.app/#business",
+        "name": "Pixel Pioneer Photography",
+        "url": "https://pioneerphotographer.vercel.app/",
+        "description": "Professional photography and 4K videography studio, India specializing in Maharashtrian weddings, pre-weddings, maternity, newborn baby shoots, indoor and outdoor portraits.",
+        "telephone": "+919970706420",
+        "email": "priyankachavan612@gmail.com",
+        "image": "https://pioneerphotographer.vercel.app/og-image.jpg",
+        "logo": "https://pioneerphotographer.vercel.app/favicon.svg",
+        "sameAs": ["https://instagram.com/pixel_pioneer1901"],
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Maharashtra",
+          "addressCountry": "IN"
+        },
+        "areaServed": [
+          { "@type": "State", "name": "Maharashtra" },
+          { "@type": "City", "name": "Pune" },
+          { "@type": "City", "name": "Mumbai" },
+          { "@type": "City", "name": "Nashik" },
+          { "@type": "City", "name": "Kolhapur" },
+          { "@type": "City", "name": "Satara" },
+          { "@type": "City", "name": "Mahabaleshwar" },
+          { "@type": "City", "name": "Lonavala" },
+          { "@type": "City", "name": "Chhatrapati Sambhajinagar" }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Photography & Videography Services",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Wedding Photography" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pre-wedding Photography" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Maternity Photography" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Baby & Newborn Shoot" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cinematic 4K Videography" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Indoor and Outdoor Photography" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Professional Portrait & Event Photography" } }
+          ]
+        }
+      }
+    </script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <noscript>
+    <div style="padding:2rem;font-family:system-ui,sans-serif;max-width:720px;margin:0 auto;">
+      <h1>Pixel Pioneer Photography — Maharashtra, India</h1>
+      <p>
+        Professional wedding, pre-wedding, maternity, newborn baby shoot, portrait, and 4K
+        videography studio serving Pune, Mumbai, Nashik, Kolhapur, Satara, Mahabaleshwar,
+        Lonavala, Konkan, and Chhatrapati Sambhajinagar, solapur, sangli.
+      </p>
+      <p>Call or WhatsApp: <a href="tel:+919970706420">+91 9970706420</a></p>
+      <p>Email: <a href="mailto:priyankachavan612@gmail.com">priyankachavan612@gmail.com</a></p>
+      <p>Instagram: <a href="https://instagram.com/pixel_pioneer1901">@pixel_pioneer1901</a></p>
+    </div>
+  </noscript>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
 </html>

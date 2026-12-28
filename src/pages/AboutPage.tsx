@@ -3,6 +3,7 @@ import { Aperture, ArrowRight, Camera, Film, Sun } from "lucide-react";
 import { aboutMedia, studioValues } from "../data";
 import SectionHeading from "../components/SectionHeading";
 import Reveal from "../components/Reveal";
+import Seo from "../components/Seo";
 
 const craftPillars = [
   {
@@ -30,11 +31,17 @@ const craftPillars = [
 export default function AboutPage() {
   return (
     <>
+      <Seo
+        title="About Our Studio — Photography Rooted in Maharashtra"
+        description="Meet Pixel Pioneer Photography — dedicated to natural & sculpted lighting, full-frame optics, editorial color grading, and timeless wedding & family storytelling across Maharashtra."
+        keywords="about Pixel Pioneer Photography, photography studio Maharashtra, indoor outdoor photographer Pune Mumbai"
+      />
       {/* Hero */}
       <section className="bg-obsidian px-5 pb-20 pt-32 text-white sm:px-8 md:pt-40 lg:px-10">
         <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-6">
             <SectionHeading
+              as="h1"
               theme="dark"
               eyebrow="About Pixel Pioneer · Maharashtra"
               title="Stories told with patience, light &amp; soul"

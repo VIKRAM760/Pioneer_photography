@@ -23,6 +23,7 @@ import {
 import Reveal from "../components/Reveal";
 import SectionHeading from "../components/SectionHeading";
 import Lightbox from "../components/Lightbox";
+import Seo from "../components/Seo";
 
 const whatsapp = `https://wa.me/${business.intlPhone}`;
 const featuredGallery = galleryItems.filter((item) => item.featured).slice(0, 6);
@@ -43,6 +44,11 @@ export default function HomePage() {
 
   return (
     <>
+      <Seo
+        title="Pixel Pioneer Photography — Wedding & Portrait Studio"
+        description="Editorial Maharashtrian wedding, pre-wedding, maternity, baby shoots, portraits, and 4K videography across Pune, Mumbai, Nashik, Kolhapur, Mahabaleshwar & Konkan."
+        keywords="wedding photographer Maharashtra, Marathi wedding photography, Pune wedding photographer, Mumbai pre-wedding shoot, Mahabaleshwar pre-wedding, maternity shoot, baby shoot, 4K videography"
+      />
       {/* ── FULL-BLEED CINEMATIC HERO ── */}
       <section className="relative flex min-h-[100svh] items-end overflow-hidden bg-obsidian text-white sm:items-center">
         {/* Background photograph */}

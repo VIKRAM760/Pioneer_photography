@@ -1,9 +1,15 @@
 import { Link } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
+import Seo from "../components/Seo";
 
 export default function NotFoundPage() {
   return (
     <section className="flex min-h-[75svh] items-center justify-center bg-obsidian px-5 pt-28 text-center text-white">
+      <Seo
+        title="Page Not Found"
+        description="The requested page could not be found on Pixel Pioneer Photography."
+        noIndex
+      />
       <div className="max-w-lg">
         <p className="text-xs font-semibold tracking-[0.3em] text-gold uppercase">404</p>
         <h1 className="mt-4 font-display text-5xl font-medium sm:text-6xl">
