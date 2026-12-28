@@ -39,11 +39,10 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        solidHeader
-          ? "border-b border-white/10 bg-obsidian/92 shadow-lg shadow-black/25 backdrop-blur-md"
-          : "bg-gradient-to-b from-obsidian/75 via-obsidian/30 to-transparent"
-      }`}
+      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${solidHeader
+        ? "border-b border-white/10 bg-obsidian/92 shadow-lg shadow-black/25 backdrop-blur-md"
+        : "bg-gradient-to-b from-obsidian/75 via-obsidian/30 to-transparent"
+        }`}
     >
       <nav
         aria-label="Primary navigation"
@@ -75,8 +74,7 @@ export default function Navbar() {
                 to={item.to}
                 end={item.to === "/"}
                 className={({ isActive }) =>
-                  `relative py-2 text-xs font-medium tracking-[0.2em] uppercase transition-colors ${
-                    isActive ? "text-gold" : "text-white/80 hover:text-white"
+                  `relative py-2 text-xs font-medium tracking-[0.2em] uppercase transition-colors ${isActive ? "text-gold" : "text-white/80 hover:text-white"
                   }`
                 }
               >
@@ -85,9 +83,8 @@ export default function Navbar() {
                     {item.label}
                     <span
                       aria-hidden
-                      className={`absolute inset-x-0 -bottom-0.5 h-[1.5px] bg-gold transition-transform duration-300 origin-left ${
-                        isActive ? "scale-x-100" : "scale-x-0"
-                      }`}
+                      className={`absolute inset-x-0 -bottom-0.5 h-[1.5px] bg-gold transition-transform duration-300 origin-left ${isActive ? "scale-x-100" : "scale-x-0"
+                        }`}
                     />
                   </>
                 )}
@@ -127,9 +124,8 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       <div
-        className={`fixed inset-0 top-20 z-40 flex flex-col justify-between bg-black px-6 py-10 backdrop-blur-xl transition-all duration-300 lg:hidden ${
-          menuOpen ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0"
-        }`}
+        className={`fixed inset-0 top-20 z-40 flex flex-col justify-between h-[92vh] bg-black px-6 py-10 backdrop-blur-xl transition-all duration-300 lg:hidden ${menuOpen ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0"
+          }`}
         aria-hidden={!menuOpen}
       >
         <ul className="flex flex-col divide-y divide-white/10">
@@ -141,8 +137,7 @@ export default function Navbar() {
                 tabIndex={menuOpen ? 0 : -1}
                 onClick={() => setMenuOpen(false)}
                 className={({ isActive }) =>
-                  `flex items-center justify-between py-5 font-display text-3xl font-medium transition ${
-                    isActive ? "text-gold" : "text-white hover:text-gold"
+                  `flex items-center justify-between py-5 font-display text-3xl font-medium transition ${isActive ? "text-gold" : "text-white hover:text-gold"
                   }`
                 }
               >

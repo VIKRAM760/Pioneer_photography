@@ -35,7 +35,7 @@ export const business = {
   region: "Maharashtra, India",
   phone: "9970706420",
   intlPhone: "919970706420",
-  email: "demo@gmail.com",
+  email: "priyankachavan612@gmail.com",
   instagram: "https://instagram.com/pixel_pioneer1901",
 };
 
